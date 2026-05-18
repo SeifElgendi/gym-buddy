@@ -1,0 +1,8 @@
+[project]
+id = "gym-buddy"
+
+[api]
+enabled = true
+
+[functions.generate-plan]
+verify_jwt = true
