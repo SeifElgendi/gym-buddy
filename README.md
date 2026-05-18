@@ -20,7 +20,24 @@ A production-ready React Native app built with **Expo**, **TypeScript**, **Supab
 
 ## Setup
 
-### 1. Install dependencies
+### Quick setup (GitHub + Supabase + local `.env`)
+
+Run the automated setup script (requires browser login for GitHub and Supabase):
+
+```bash
+cd ~/gym-buddy
+./scripts/setup-infra.sh
+```
+
+This will:
+1. Log you into GitHub and create the `gym-buddy` repository
+2. Create a Supabase project and run migrations
+3. Deploy the `generate-plan` Edge Function
+4. Write your Supabase keys to `.env`
+
+### Manual setup
+
+#### 1. Install dependencies
 
 ```bash
 cd gym-buddy
